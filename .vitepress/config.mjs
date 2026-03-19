@@ -2,8 +2,8 @@ import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  // base 设置成你的github仓库名，格式：/你的用户名/仓库名/
-  base: '/Fyj-wlc/blog/',
+  // GitHub Pages 项目页只需要仓库名路径
+  base: '/blog/',
   title: "技术极客 | 独立开发者",
   description: "自动化与 AI 技术驱动的独立开发者，RPA专家，正在备战蓝桥杯",
   themeConfig: {
