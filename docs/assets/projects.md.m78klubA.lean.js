@@ -1,0 +1,1 @@
+import{_ as e,o as l,c as i,a1 as r}from"./chunks/framework.Dx5gmCvw.js";const b=JSON.parse('{"title":"项目案例与演示","description":"","frontmatter":{},"headers":[],"relativePath":"projects.md","filePath":"projects.md"}'),o={name:"projects.md"};function t(c,a,n,d,h,s){return l(),i("div",null,a[0]||(a[0]=[r("",35)]))}const m=e(o,[["render",t]]);export{b as __pageData,m as default};

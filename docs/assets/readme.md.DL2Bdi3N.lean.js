@@ -1,0 +1,1 @@
+import{_ as a,o as n,c as e,a1 as i}from"./chunks/framework.Dx5gmCvw.js";const g=JSON.parse('{"title":"VitePress-demo","description":"","frontmatter":{},"headers":[],"relativePath":"readme.md","filePath":"readme.md"}'),p={name:"readme.md"};function t(l,s,r,h,o,c){return n(),e("div",null,s[0]||(s[0]=[i("",13)]))}const k=a(p,[["render",t]]);export{g as __pageData,k as default};

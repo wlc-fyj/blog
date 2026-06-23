@@ -1,0 +1,1 @@
+import{_ as r,o as t,c as n,a1 as e}from"./chunks/framework.Dx5gmCvw.js";const d=JSON.parse('{"title":"关于我","description":"","frontmatter":{},"headers":[],"relativePath":"about.md","filePath":"about.md"}'),o={name:"about.md"};function l(i,a,s,g,h,c){return t(),n("div",null,a[0]||(a[0]=[e("",18)]))}const _=r(o,[["render",l]]);export{d as __pageData,_ as default};
